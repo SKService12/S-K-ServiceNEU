@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://snkservice.de/sitemap.xml
